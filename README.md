@@ -1,7 +1,7 @@
 <div align="center">
   <img src="imagenes/banner_GH2.png" alt="Demo" width="full">
   <h1>👋 ¡Hola, soy Pedro Mencías!</h1>
-  <p>Desarrollador apasionado con un enfoque en el aprendizaje continuo y la colaboración.</p>
+  <p>Arquitectura de IA Local · Sistemas RAG · Ingeniería Anti-Deuda Técnica.</p>
 </div>
 
 <div align="center">
@@ -23,11 +23,40 @@
 
 ### <h1>🚀 Sobre Mí</h1>
 
-Soy un entusiasta de la programación siempre buscando nuevas formas de aprender y construir. Mi pasión radica en la resolución de problemas a través del código y en la constante exploración de nuevas tecnologías.
+Soy Técnico Superior en Sistemas con más de 18 años de experiencia dirigiendo procesos y equipos en entornos industriales. Tras consolidar mi perfil hacia la ingeniería de inteligencia artificial, diseño sistemas portables en Python que priorizan la privacidad de los datos, la eficiencia en hardware modesto y el control de calidad del software.
+
+### <h1>🛠️ Qué construyo y cómo trabajo</h1>
+
+• IA Local y Modelos Ligeros (SLMs): Despliegue de modelos cuantizados en local mediante Ollama y llama.cpp, forzando salidas estructuradas y cadenas de razonamiento por esquema para maximizar la precisión con bajo consumo de recursos.
+• Pipelines RAG y Datos Privados: Ingesta documental, chunking, embeddings y búsqueda vectorial en ChromaDB con backends en FastAPI listos para funcionar sin depender de APIs externas.
+• Ingeniería Anti-Deuda Técnica (SDD): Desarrollo guiado por contratos estrictos, pruebas unitarias por bloques y auditoría automatizada para asegurar que el código generado con asistencia de IA sea mantenible y reproducible.
+
+### <h1>🚀 Proyectos Destacados</h1>
+
+• Fine-Tuning Automatizado: Pipeline completo para especializar modelos pequeños con LoRA y QLoRA, exportar a formato cuantizado GGUF y registrar en Ollama con verificación de integridad por hashes SHA-256.
+• Clasificador de Correo Local: Sistema de triaje de bandeja de entrada ejecutado íntegramente en local con modelos ultracompactos (0.5B) y gramáticas JSON para detectar urgencia y phishing sin comprometer la privacidad.
+• Eliminador de Deuda Técnica: Herramienta de diagnóstico y refactorización para Python que combina análisis estático con modelos locales para sanear código antes de pasar a producción.
+• Gestor Documental Offline: Aplicación de escritorio en Python para organizar, indexar y consultar archivos privados mediante búsqueda semántica local.
+
+### <h1>🧰 Stack Principal</h1>
+
+• Lenguajes y Backend: Python · FastAPI · SQL · Bash · JavaScript
+• IA, Vectores y Fine-Tuning: Ollama · llama.cpp · ChromaDB · Hugging Face · PEFT / LoRA · Pydantic
+• Infraestructura y Calidad: Docker · Linux · Git · Pytest · Desarrollo Guiado por Contratos
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,js,react,vite,nodejs,python,kotlin,firebase,md,git,github,vscode,ollama&perline=7)](https://skillicons.dev)
+
+</div>
+
 
 ### <h1>📚 Formación Continua</h1>
 
-Saqué mi Titulación de Técnico Superior en Sistemas de Telecomunicaciones e Informática hace ya muchos años, pero nunca dejo de aprender cosas nuevas. No hay mejor aptitud que mantenerse actualizado... nuestro campo cambia constantemente. En la actualidad estoy aplicándome en las certificaciones de Oracle, y me alegra compartir que he logrado:
+• Técnico Superior en Sistemas de Telecomunicaciones e Informática
+• OCI Generative AI Professional (Oracle Cloud Infrastructure)
+• OCI AI Vector Search Professional (Oracle Cloud Infrastructure)
+
 
 <div align="center" font-size: clamp(8px, 1.5vw, 14px);>
 
@@ -41,34 +70,15 @@ Saqué mi Titulación de Técnico Superior en Sistemas de Telecomunicaciones e I
 
 </div>
 
-En cuanto a lenguajes de programación, estoy inmerso en el aprendizaje y la profundización de:
+### <h1>📬 Contacto y Colaboración</h1>
 
--   **Kotlin**: Explorando el desarrollo moderno de aplicaciones.
--   **React**: Construyendo interfaces de usuario dinámicas y reactivas.
--   **Python**: Utilizándolo para scripting, desarrollo backend y análisis de datos.
+Abierto a colaborar como asesor técnico o arquitecto de soluciones IA en startups y equipos que busquen estabilizar su plataforma, optimizar costes de inferencia o desplegar sistemas RAG fiables.
 
-### <h1>🌱 Mis Intereses</h1>
-
-Me interesa todo lo relacionado con el desarrollo de software, desde la concepción de una idea hasta la implementación y optimización. Siempre estoy abierto a nuevos desafíos y a expandir mi conjunto de habilidades.
-
-### <h1>✨ Busco Colaborar</h1>
-
-Me encantaría colaborar en proyectos que permitan **ayudar a otros** y en los que pueda aplicar mis conocimientos mientras sigo aprendiendo. Si tienes una idea o un proyecto en el que crees que puedo aportar, ¡no dudes en contactarme!
-
-### <h1>📬 ¿Cómo Contactarme?</h1>
-
-La mejor forma de contactarme es a través de **email**. Puedes enviarme un correo electrónico y con gusto responderé.
 <div align="center">
 <a href="mailto:beyond.digital.web@gmail.com/">
     <img align="center" src="https://i.postimg.cc/25BgCtcZ/email-png2.png" width="256" alt="Portfolio" /> 
   </a>
 </div>
-
-
-### <h1>⚡ Dato Curioso</h1>
-
-A pesar de mi experiencia, me considero un "newbie" eterno, siempre con ganas de aprender como si fuera el primer día. ¡Esa es la chispa que me mantiene motivado!
-
 
 <div align="center">
 
@@ -88,18 +98,6 @@ A pesar de mi experiencia, me considero un "newbie" eterno, siempre con ganas de
 </p>
 
 <br/>
-
-
-
-## <h1>🛠️ Lenguajes y Herramientas</h1>
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,js,react,vite,nodejs,python,kotlin,firebase,md,git,github,vscode,ollama&perline=7)](https://skillicons.dev)
-
-</div>
-
-
 
 ## <h1>📊 Estadísticas de GitHub</h1>
 
