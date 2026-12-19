@@ -28,20 +28,27 @@ Soy Técnico Superior en Sistemas con más de 18 años de experiencia dirigiendo
 ### <h1>🛠️ Qué construyo y cómo trabajo</h1>
 
 • IA Local y Modelos Ligeros (SLMs): Despliegue de modelos cuantizados en local mediante Ollama y llama.cpp, forzando salidas estructuradas y cadenas de razonamiento por esquema para maximizar la precisión con bajo consumo de recursos.
+
 • Pipelines RAG y Datos Privados: Ingesta documental, chunking, embeddings y búsqueda vectorial en ChromaDB con backends en FastAPI listos para funcionar sin depender de APIs externas.
+
 • Ingeniería Anti-Deuda Técnica (SDD): Desarrollo guiado por contratos estrictos, pruebas unitarias por bloques y auditoría automatizada para asegurar que el código generado con asistencia de IA sea mantenible y reproducible.
 
 ### <h1>🚀 Proyectos Destacados</h1>
 
 • Fine-Tuning Automatizado: Pipeline completo para especializar modelos pequeños con LoRA y QLoRA, exportar a formato cuantizado GGUF y registrar en Ollama con verificación de integridad por hashes SHA-256.
+
 • Clasificador de Correo Local: Sistema de triaje de bandeja de entrada ejecutado íntegramente en local con modelos ultracompactos (0.5B) y gramáticas JSON para detectar urgencia y phishing sin comprometer la privacidad.
+
 • Eliminador de Deuda Técnica: Herramienta de diagnóstico y refactorización para Python que combina análisis estático con modelos locales para sanear código antes de pasar a producción.
+
 • Gestor Documental Offline: Aplicación de escritorio en Python para organizar, indexar y consultar archivos privados mediante búsqueda semántica local.
 
 ### <h1>🧰 Stack Principal</h1>
 
 • Lenguajes y Backend: Python · FastAPI · SQL · Bash · JavaScript
+
 • IA, Vectores y Fine-Tuning: Ollama · llama.cpp · ChromaDB · Hugging Face · PEFT / LoRA · Pydantic
+
 • Infraestructura y Calidad: Docker · Linux · Git · Pytest · Desarrollo Guiado por Contratos
 
 <div align="center">
@@ -54,7 +61,9 @@ Soy Técnico Superior en Sistemas con más de 18 años de experiencia dirigiendo
 ### <h1>📚 Formación Continua</h1>
 
 • Técnico Superior en Sistemas de Telecomunicaciones e Informática
+
 • OCI Generative AI Professional (Oracle Cloud Infrastructure)
+
 • OCI AI Vector Search Professional (Oracle Cloud Infrastructure)
 
 
